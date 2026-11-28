@@ -1,5 +1,5 @@
 /* ==========================================================
-   Sales Reply AI — Live Supabase Auth & Blog Filter Client
+   Insaf AI — Live Supabase Auth & Blog Filter Client
    ========================================================== */
 (function () {
     'use strict';
